@@ -1,1 +1,1 @@
-My personal neovim config
+我的neovim config
