@@ -1,6 +1,6 @@
 # 为什么使用nvim/vim而不是vscode
 
-`vscode`应该已经非常火，且做到了开箱即用，又是`ts`的。
+`vscode`应该已经非常火，且做到了开箱即用，又是基于`ts`的。
 
 而最终选择使用`nvim/vim`的原因：
 
@@ -16,3 +16,4 @@
 不是原因：
 - 快。零配置的`nvim`当然快，但是配置了[lsp](/lsp%E4%BD%BF%E7%94%A8.md)，[treesitter](/treesitter%E4%BD%BF%E7%94%A8.md)等的`nvim`
 可能比`vscode`更慢。
+- 丰富的插件生态。**原则是尽量不使用插件**。
